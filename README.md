@@ -4,7 +4,7 @@ Full-Stack & Mobile Software Engineer building production web applications, REST
 
 - Focus: **TypeScript / Next.js**, **Node.js**, **Flutter / Dart**, **Cloud Firestore**, and **Payment Systems (Flutterwave / Paystack)**
 - Currently building & shipping production client platforms with automated testing and CI verification
-- Reach me: [LinkedIn](https://linkedin.com/in/YOUR_HANDLE) · [Portfolio](https://YOUR_PORTFOLIO_URL) · `esesmithechanomi@gmail.com`
+- Reach me: [LinkedIn](https://www.linkedin.com/in/esesmithechanomi/)  · `esesmithechanomi@gmail.com`
 
 ---
 
