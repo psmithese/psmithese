@@ -1,27 +1,29 @@
 ### Ese Smith Echanomi
 
-Full-Stack & Mobile Software Engineer building production web applications, REST APIs, and cross-platform Flutter apps.
+Software Engineer designing and shipping full-stack web platforms, mobile apps, and payment-critical backend systems.
 
-- Focus: **TypeScript / Next.js**, **Node.js**, **Flutter / Dart**, **Cloud Firestore**, and **Payment Systems (Flutterwave / Paystack)**
-- Currently building & shipping production client platforms with automated testing and CI verification
-- Reach me: [LinkedIn](https://www.linkedin.com/in/esesmithechanomi/)  · `esesmithechanomi@gmail.com`
-
----
-
-#### Selected Engineering Work
-
-| Project | Architecture & Engineering Focus | Stack |
-| :--- | :--- | :--- |
-| **[PrinceBrumeBook](https://princebrume.netlify.app)** *(Commercial)* | Digital & hardcover bookstore with server-authoritative kobo pricing, Flutterwave V3 verification, transactional stock reservations, token-gated PDF streaming, and live admin CMS. Covered by 216 automated Vitest tests + CI. | Next.js 16, TypeScript, Cloud Firestore REST, Flutterwave, Netlify |
-| **[Betwise](https://github.com/psmithese/Betwise)** | RESTful backend service handling platform logic, structured API endpoints, and server validation. | JavaScript, Node.js, REST API |
-| **[Campus-Lost-Found-api](https://github.com/psmithese/Campus-Lost-Found-api)** | Full-featured backend API managing item reporting, search, claims, and status workflows. | JavaScript, Node.js, REST API |
-| **[Pharmacy-drug-api](https://github.com/psmithese/Pharmacy-drug-api)** | Pharmaceutical inventory & drug data REST API with full CRUD endpoints and structured validation. | JavaScript, Node.js, REST API |
-| **[Gamification](https://github.com/psmithese/Gamification)** | Interactive cross-platform mobile learning application built around game mechanics. | Flutter, Dart |
+**Core Stack:** TypeScript · Next.js · React · Node.js · Flutter / Dart · Cloud Firestore · Payment Gateways  
+**Connect:** [LinkedIn](https://www.linkedin.com/in/esesmithechanomi/) · `esesmithechanomi@gmail.com`
 
 ---
 
-#### Core Stack
-- **Web & Frontend:** TypeScript, Next.js (App Router), React, Tailwind CSS
-- **Backend & Data:** Node.js, Express, REST APIs, Google Cloud Firestore, Firebase Auth (RS256)
-- **Mobile:** Flutter, Dart, Kotlin
-- **Payments, Auth & Tooling:** Flutterwave V3, Paystack, HMAC/Webhook Verification, Vitest, GitHub Actions, Netlify
+#### Shipped Production Platforms *(Private Client / Commercial Source Code)*
+
+> Source repositories for commercial products are private; live deployments are linked below and technical architecture walkthroughs are available on request.
+
+- **[Payskul](https://payskul.com/)** — *Fintech & Education Payments Platform ("School Now Pay Later")*  
+  Digital payments platform enabling zero-fee school fee payments, educational loan workflows, exam registration payments, and school commerce in Nigeria *(add your exact role/stack: e.g., Flutter mobile / React / Node.js / payment integration)*.
+
+- **[Mirdex Digital Menu](https://www.mirdexdigitalmenu.com/)** — *Next-Gen Restaurant OS*  
+  Production restaurant platform powering interactive digital menus and hospitality workflows *(add 1 line on stack/architecture)*.
+
+- **[FuelSure](https://fuelsure.netlify.app/)** — *On-Demand Fuel Delivery Platform*  
+  Full-stack customer web portal and real-time admin operations dashboard with live state synchronization (`Netlify`).
+
+- **Prince Brume Bookstore** *(Commercial Digital Publishing & eCommerce — link `https://princebrume.netlify.app` once public)*  
+  Next.js 16 + Cloud Firestore bookstore featuring server-authoritative integer kobo pricing, Flutterwave V3 transaction & webhook verification, atomic stock reservations (`updateMask` partial writes), token-gated PDF streaming, live admin sync, and **216 automated Vitest tests + GitHub Actions CI**.
+
+
+#### Engineering Focus
+- **Payment & Data Integrity:** Server-side price calculation in integer minor units, idempotent webhook verification, and atomic transactional writes.
+- **Security & Reliability:** Origin/CSRF protection, timing-safe signature validation, server-side role guards, and automated CI checks before deployment.
